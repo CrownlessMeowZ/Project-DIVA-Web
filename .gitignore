@@ -13,8 +13,12 @@ build/
 # Local LLM tools
 grok-prompt.txt
 audit_report.md
+codebase_inventory.md
+visual_ux_critique.md
 
 # Local AI / CLI session artifacts (keep on disk, never commit)
+.grok/
+.claude/
 terminals/
 agent-tools/
 mcps/

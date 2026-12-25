@@ -12,6 +12,3 @@ build/
 
 # Agent tools cache
 agent-tools/
-
-# Backend env
-backend/.env
